@@ -316,8 +316,8 @@ a:focus {
 
 .btr-hero2__btn--outline:hover {
     background: #fff;
-    border-color: rgba(255, 255, 255, 0.55);
-    color: #111827;
+    border-color: rgba(255, 255, 255, 0.55) !important;
+    color: #111827 !important;
 }
 
 /* -------- Small fix: ensure icons inherit color properly -------- */
